@@ -39,6 +39,7 @@ networking, endpoint administration, access control, and PHI handling under HIPA
 
 | Area&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Focus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |---|---|---|
+| 🔄 **Network Automation** | [Network Device Sanitization Automation](https://github.com/Obinwa012/network-device-sanitization-automation) | Multi-Platform Sanitization · SecureCRT · Python Automation · Knowledge Hub · Parallel Device Processing |
 | 🔥 **Network Security** | [Enterprise Network Security Lab](https://github.com/Obinwa012/enterprise-network-security-lab)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | FortiGate 500E · Cisco C9200 · DHCP · Routing · Firewall Fundamentals |
 | 🏪 **Retail Networking** | [Multi-Site Secure Network](https://github.com/Obinwa012/multi-site-network-packet-tracer)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Packet Tracer · Router-on-a-Stick · Inter-VLAN Routing · ACL Guest Isolation |
 
